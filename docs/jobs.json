@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-24T18:06:06+00:00",
+ "generated_at": "2026-12-25T03:56:05+00:00",
  "jobs": [
+  {
+   "id": "674dc89a3bde",
+   "company": "PayPal",
+   "type": "Bank & Finance",
+   "title": "Software Engineer, iOS",
+   "location": "Software Engineer, iOS\nBangalore, Karnataka, India + 1 more\nSoftware Engineering\nPosted 10 days ago",
+   "city": "Bengaluru",
+   "exp": "Not stated",
+   "url": "https://paypal.eightfold.ai/careers/job/274923870546",
+   "ext_id": "al.eightfold.ai/careers/job/274923870546",
+   "desc": "",
+   "keywords": [],
+   "first_seen": "2026-12-25T03:56:05+00:00"
+  },
+  {
+   "id": "83633f27d5c6",
+   "company": "PayPal",
+   "type": "Bank & Finance",
+   "title": "Software Engineer",
+   "location": "Software Engineer\nBangalore, Karnataka, India + 1 more\nSoftware Engineering\nPosted 2 days ago",
+   "city": "Bengaluru",
+   "exp": "Not stated",
+   "url": "https://paypal.eightfold.ai/careers/job/274924248126",
+   "ext_id": "al.eightfold.ai/careers/job/274924248126",
+   "desc": "",
+   "keywords": [],
+   "first_seen": "2026-12-25T03:56:05+00:00"
+  },
+  {
+   "id": "04e29443b5f0",
+   "company": "PayPal",
+   "type": "Bank & Finance",
+   "title": "Software Engineer, iOS",
+   "location": "Software Engineer, iOS\nBangalore, Karnataka, India + 1 more\nSoftware Engineering\nPosted 8 days ago",
+   "city": "Bengaluru",
+   "exp": "Not stated",
+   "url": "https://paypal.eightfold.ai/careers/job/274923921767",
+   "ext_id": "al.eightfold.ai/careers/job/274923921767",
+   "desc": "",
+   "keywords": [],
+   "first_seen": "2026-12-25T03:56:05+00:00"
+  },
   {
    "id": "4fe4c5105493",
    "company": "Goldman Sachs",
@@ -16,29 +58,15 @@
    "first_seen": "2026-12-24T18:06:06+00:00"
   },
   {
-   "id": "39a9cf7de3e0",
-   "company": "Goldman Sachs",
-   "type": "Bank & Finance",
-   "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
-   "location": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering\nBengaluru·India\n·Associate\nSoftware Engineering\nshare\nShare\nbookmark_border\nSave",
-   "city": "Bengaluru",
-   "exp": "Not stated",
-   "url": "https://higher.gs.com/roles/192019",
-   "ext_id": "https://higher.gs.com/roles/192019",
-   "desc": "",
-   "keywords": [],
-   "first_seen": "2026-12-24T18:06:06+00:00"
-  },
-  {
-   "id": "33b09e3bb154",
+   "id": "9f1e24e42bfb",
    "company": "Mastercard",
    "type": "Bank & Finance",
-   "title": "Software Engineer",
+   "title": "Vice President, Software Engineering",
    "location": "Pune, India",
    "city": "Pune",
    "exp": "Not stated",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer_R-290463",
-   "ext_id": "/job/Pune-India/Software-Engineer_R-290463",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Software-Engineering_R-296630",
+   "ext_id": "/job/Pune-India/Vice-President--Software-Engineering_R-296630",
    "desc": "",
    "keywords": [],
    "first_seen": "2026-12-24T18:06:06+00:00"
@@ -58,20 +86,6 @@
    "first_seen": "2026-12-24T18:06:06+00:00"
   },
   {
-   "id": "33b09e3bb154",
-   "company": "Mastercard",
-   "type": "Bank & Finance",
-   "title": "Software Engineer",
-   "location": "Pune, India",
-   "city": "Pune",
-   "exp": "Not stated",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer_R-290463",
-   "ext_id": "/job/Pune-India/Software-Engineer_R-290463",
-   "desc": "",
-   "keywords": [],
-   "first_seen": "2026-12-24T18:06:06+00:00"
-  },
-  {
    "id": "9f1e24e42bfb",
    "company": "Mastercard",
    "type": "Bank & Finance",
@@ -81,20 +95,6 @@
    "exp": "Not stated",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Software-Engineering_R-296630",
    "ext_id": "/job/Pune-India/Vice-President--Software-Engineering_R-296630",
-   "desc": "",
-   "keywords": [],
-   "first_seen": "2026-12-24T18:06:06+00:00"
-  },
-  {
-   "id": "33b09e3bb154",
-   "company": "Mastercard",
-   "type": "Bank & Finance",
-   "title": "Software Engineer",
-   "location": "Pune, India",
-   "city": "Pune",
-   "exp": "Not stated",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer_R-290463",
-   "ext_id": "/job/Pune-India/Software-Engineer_R-290463",
    "desc": "",
    "keywords": [],
    "first_seen": "2026-12-24T18:06:06+00:00"
@@ -118,7 +118,7 @@
    "company": "Microsoft",
    "type": "GCC",
    "title": "Software Engineer",
-   "location": "Software Engineer\nIndia, Telangana, Hyderabad\nPosted 12 hours ago",
+   "location": "Software Engineer\nIndia, Telangana, Hyderabad\nPosted a day ago",
    "city": "Hyderabad",
    "exp": "Not stated",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050960?lc=India&q=software+engineer",
@@ -184,48 +184,6 @@
     "Angular"
    ],
    "first_seen": "2026-12-24T18:06:06+00:00"
-  },
-  {
-   "id": "9510d705d972",
-   "company": "Goldman Sachs",
-   "type": "Bank & Finance",
-   "title": "GBM - Private Dept-Bengaluru-Associate-Software Engineering",
-   "location": "GBM - Private Dept-Bengaluru-Associate-Software Engineering\nBengaluru·India\n·Associate\nSoftware Engineering\nshare\nShare\nbookmark_border\nSave",
-   "city": "Bengaluru",
-   "exp": "Not stated",
-   "url": "https://higher.gs.com/roles/191245",
-   "ext_id": "https://higher.gs.com/roles/191245",
-   "desc": "",
-   "keywords": [],
-   "first_seen": "2026-12-24T04:13:31+00:00"
-  },
-  {
-   "id": "e6e02a773153",
-   "company": "PayPal",
-   "type": "Bank & Finance",
-   "title": "Software Engineer",
-   "location": "Software Engineer\nChennai, Tamil Nadu, India\nSoftware Engineering\nPosted 3 days ago",
-   "city": "Chennai",
-   "exp": "Not stated",
-   "url": "https://paypal.eightfold.ai/careers/job/274923957890",
-   "ext_id": "al.eightfold.ai/careers/job/274923957890",
-   "desc": "",
-   "keywords": [],
-   "first_seen": "2026-12-24T04:13:31+00:00"
-  },
-  {
-   "id": "e0bc67280d7e",
-   "company": "PayPal",
-   "type": "Bank & Finance",
-   "title": "Software Engineer, Fullstack",
-   "location": "Software Engineer, Fullstack\nChennai, Tamil Nadu, India\nSoftware Engineering\nPosted 8 days ago",
-   "city": "Chennai",
-   "exp": "Not stated",
-   "url": "https://paypal.eightfold.ai/careers/job/274923957912",
-   "ext_id": "al.eightfold.ai/careers/job/274923957912",
-   "desc": "",
-   "keywords": [],
-   "first_seen": "2026-12-24T04:13:31+00:00"
   },
   {
    "id": "f5d37f293d81",
@@ -1558,16 +1516,48 @@
    "first_seen": "2026-11-14T12:37:50+00:00"
   },
   {
-   "id": "251b75cc5e56",
+   "id": "e3e6b4fc629a",
    "company": "Amazon",
    "type": "GCC",
-   "title": "Software Development Engineer, Amazon Books",
-   "location": "IN, TN, Chennai",
-   "city": "Chennai",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "IN, KA, Bengaluru",
+   "city": "Bengaluru",
    "exp": "2+ yrs",
-   "url": "https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books",
-   "ext_id": "3193935",
-   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design Amazon Kindle is a revolutionary reading device and one of the most innovative devices at Amazon. Our Organization is looking for an inventive and technically skilled Software Development Engineer to join",
+   "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech",
+   "ext_id": "10590909",
+   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Knowledge of professional software engineering & best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control management, continuous deployments, testing, and operational excellence Are you excited about building the future of Retail Automation powered by Generative AI?Retail Business Services (RBS) supports Amazon's Retail business growth WW through three core tasks. These are (a)",
+   "keywords": [],
+   "first_seen": "2026-11-14T12:37:50+00:00"
+  },
+  {
+   "id": "b177af3066dd",
+   "company": "Amazon",
+   "type": "GCC",
+   "title": "Software Development Engineer, Finance Technology",
+   "location": "IN, TS, Hyderabad",
+   "city": "Hyderabad",
+   "exp": "1+ yrs",
+   "url": "https://www.amazon.jobs/en/jobs/10583673/software-development-engineer-finance-technology",
+   "ext_id": "10583673",
+   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language We are responsible for billions of dollars of payments each month to millions of Amazon vendors across the globe. We delight our vendors by paying them when they want and how they want, accurately and",
+   "keywords": [
+    "Java",
+    "C++",
+    "C#"
+   ],
+   "first_seen": "2026-11-14T12:37:50+00:00"
+  },
+  {
+   "id": "5c242a5488cd",
+   "company": "Amazon",
+   "type": "GCC",
+   "title": "Software Development Engineer, Finance Technology",
+   "location": "IN, TS, Hyderabad",
+   "city": "Hyderabad",
+   "exp": "1+ yrs",
+   "url": "https://www.amazon.jobs/en/jobs/10585542/software-development-engineer-finance-technology",
+   "ext_id": "10585542",
+   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language We are responsible for billions of dollars of payments each month to millions of Amazon vendors across the globe. We delight our vendors by paying them when they want and how they want, accurately and",
    "keywords": [
     "Java",
     "C++",
@@ -1632,48 +1622,16 @@
    "first_seen": "2026-11-14T12:37:50+00:00"
   },
   {
-   "id": "e3e6b4fc629a",
+   "id": "251b75cc5e56",
    "company": "Amazon",
    "type": "GCC",
-   "title": "Software Development Engineer, RBS Tech",
-   "location": "IN, KA, Bengaluru",
-   "city": "Bengaluru",
+   "title": "Software Development Engineer, Amazon Books",
+   "location": "IN, TN, Chennai",
+   "city": "Chennai",
    "exp": "2+ yrs",
-   "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech",
-   "ext_id": "10590909",
-   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Knowledge of professional software engineering & best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control management, continuous deployments, testing, and operational excellence Are you excited about building the future of Retail Automation powered by Generative AI?Retail Business Services (RBS) supports Amazon's Retail business growth WW through three core tasks. These are (a)",
-   "keywords": [],
-   "first_seen": "2026-11-14T12:37:50+00:00"
-  },
-  {
-   "id": "b177af3066dd",
-   "company": "Amazon",
-   "type": "GCC",
-   "title": "Software Development Engineer, Finance Technology",
-   "location": "IN, TS, Hyderabad",
-   "city": "Hyderabad",
-   "exp": "1+ yrs",
-   "url": "https://www.amazon.jobs/en/jobs/10583673/software-development-engineer-finance-technology",
-   "ext_id": "10583673",
-   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language We are responsible for billions of dollars of payments each month to millions of Amazon vendors across the globe. We delight our vendors by paying them when they want and how they want, accurately and",
-   "keywords": [
-    "Java",
-    "C++",
-    "C#"
-   ],
-   "first_seen": "2026-11-14T12:37:50+00:00"
-  },
-  {
-   "id": "5c242a5488cd",
-   "company": "Amazon",
-   "type": "GCC",
-   "title": "Software Development Engineer, Finance Technology",
-   "location": "IN, TS, Hyderabad",
-   "city": "Hyderabad",
-   "exp": "1+ yrs",
-   "url": "https://www.amazon.jobs/en/jobs/10585542/software-development-engineer-finance-technology",
-   "ext_id": "10585542",
-   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language We are responsible for billions of dollars of payments each month to millions of Amazon vendors across the globe. We delight our vendors by paying them when they want and how they want, accurately and",
+   "url": "https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books",
+   "ext_id": "3193935",
+   "desc": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design Amazon Kindle is a revolutionary reading device and one of the most innovative devices at Amazon. Our Organization is looking for an inventive and technically skilled Software Development Engineer to join",
    "keywords": [
     "Java",
     "C++",
@@ -1861,9 +1819,9 @@
    "system": "",
    "method": "page",
    "status": "ok",
-   "count": 4,
+   "count": 2,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "JPMorgan Chase",
@@ -1874,7 +1832,7 @@
    "status": "failed",
    "count": 0,
    "error": "oracle: HTTP 302 '<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charse' | oracle: HTTP 302 '<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charse' | browser: page showed no job list (needs a custom scraper) oracle: HTTP 302 '",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Morgan Stanley",
@@ -1885,7 +1843,7 @@
    "status": "failed",
    "count": 0,
    "error": "eightfold: HTTP 403 '{\"message\": \"Not authorized for PCSX\"}\\n' | browser: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.morganstanley.com/careers/career-opportunities-search\nCall log:\n  - navigating to \"https://www.morganstanley.com/careers/career-op",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Citi",
@@ -1896,7 +1854,7 @@
    "status": "ok",
    "count": 9,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Deutsche Bank",
@@ -1907,7 +1865,7 @@
    "status": "ok",
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Barclays",
@@ -1918,7 +1876,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "HSBC",
@@ -1929,7 +1887,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Wells Fargo",
@@ -1940,7 +1898,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Standard Chartered",
@@ -1951,7 +1909,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "BNY",
@@ -1962,7 +1920,7 @@
    "status": "ok",
    "count": 25,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "State Street",
@@ -1973,7 +1931,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Fidelity Investments",
@@ -1984,7 +1942,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Capital One",
@@ -1995,7 +1953,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "American Express",
@@ -2006,7 +1964,7 @@
    "status": "failed",
    "count": 0,
    "error": "eightfold: HTTP 404 '<!DOCTYPE html>\\n<html lang=\"en\">\\n\\n  <head>\\n    <meta charset=\"utf-8\">\\n' | eightfold: HTTP 404 '<!DOCTYPE html>\\n<html lang=\"en\">\\n\\n  <head>\\n    <meta charset=\"utf-8\">\\n' | browser: page showed no job list (needs a custom scraper) ei",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Visa",
@@ -2017,7 +1975,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Mastercard",
@@ -2026,9 +1984,9 @@
    "system": "workday",
    "method": "feed",
    "status": "ok",
-   "count": 6,
+   "count": 4,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "PayPal",
@@ -2037,9 +1995,9 @@
    "system": "eightfold",
    "method": "page",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "HDFC Bank",
@@ -2050,7 +2008,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "ICICI Bank",
@@ -2060,8 +2018,8 @@
    "method": "",
    "status": "failed",
    "count": 0,
-   "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "error": "page: HTTPSConnectionPool(host='www.icicicareers.com', port=443): Max retries exceeded | browser: Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.icicicareers.com/\", waiting until \"domcontentloaded\"\n",
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Axis Bank",
@@ -2072,7 +2030,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Kotak Mahindra Bank",
@@ -2083,7 +2041,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Bajaj Finserv",
@@ -2094,7 +2052,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Microsoft",
@@ -2105,7 +2063,7 @@
    "status": "ok",
    "count": 1,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Amazon",
@@ -2116,7 +2074,7 @@
    "status": "ok",
    "count": 44,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Google",
@@ -2127,7 +2085,7 @@
    "status": "ok",
    "count": 9,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Walmart Global Tech",
@@ -2138,7 +2096,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Target",
@@ -2149,7 +2107,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Lowe's",
@@ -2160,7 +2118,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Intuit",
@@ -2171,7 +2129,7 @@
    "status": "ok",
    "count": 1,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Adobe",
@@ -2182,7 +2140,7 @@
    "status": "ok",
    "count": 4,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Salesforce",
@@ -2193,7 +2151,7 @@
    "status": "ok",
    "count": 2,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Oracle",
@@ -2204,7 +2162,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "SAP Labs India",
@@ -2215,7 +2173,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Cisco",
@@ -2226,7 +2184,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Intel",
@@ -2237,7 +2195,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "NVIDIA",
@@ -2248,7 +2206,7 @@
    "status": "ok",
    "count": 3,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Qualcomm",
@@ -2259,7 +2217,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "AMD",
@@ -2270,7 +2228,7 @@
    "status": "failed",
    "count": 0,
    "error": "page: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with | browser: Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://careers.amd.com/careers-home/jobs\", waiting until \"domcontentloaded\"\n",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Micron",
@@ -2281,7 +2239,7 @@
    "status": "ok",
    "count": 1,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Dell",
@@ -2292,7 +2250,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Broadcom",
@@ -2303,7 +2261,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Synopsys",
@@ -2314,7 +2272,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Cadence",
@@ -2325,7 +2283,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Autodesk",
@@ -2336,7 +2294,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Atlassian",
@@ -2347,7 +2305,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Uber",
@@ -2358,7 +2316,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "ServiceNow",
@@ -2369,7 +2327,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Workday",
@@ -2380,7 +2338,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Thomson Reuters",
@@ -2391,7 +2349,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Flipkart",
@@ -2402,7 +2360,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Swiggy",
@@ -2413,7 +2371,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Zomato",
@@ -2424,7 +2382,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.zomato.com/careers\nCall log:\n  - navigating to \"https://www.zomato.com/careers\", waiting until \"domcontentloaded\"\n",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Ola",
@@ -2435,7 +2393,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Freshworks",
@@ -2446,7 +2404,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Zoho",
@@ -2457,7 +2415,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Postman",
@@ -2468,7 +2426,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "BrowserStack",
@@ -2479,7 +2437,7 @@
    "status": "ok",
    "count": 0,
    "error": "greenhouse: HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}'",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Druva",
@@ -2490,7 +2448,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Nutanix",
@@ -2501,7 +2459,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Rubrik",
@@ -2512,7 +2470,7 @@
    "status": "ok",
    "count": 3,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Databricks",
@@ -2523,7 +2481,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Stripe",
@@ -2534,7 +2492,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Cloudflare",
@@ -2545,7 +2503,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Datadog",
@@ -2556,7 +2514,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "MongoDB",
@@ -2567,7 +2525,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Okta",
@@ -2578,7 +2536,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "GitLab",
@@ -2589,7 +2547,7 @@
    "status": "ok",
    "count": 1,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Twilio",
@@ -2600,7 +2558,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Coinbase",
@@ -2611,7 +2569,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Pinterest",
@@ -2622,7 +2580,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Airbnb",
@@ -2633,7 +2591,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Elastic",
@@ -2644,7 +2602,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "ThoughtSpot",
@@ -2655,7 +2613,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "TCS",
@@ -2666,7 +2624,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Infosys",
@@ -2677,7 +2635,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Wipro",
@@ -2688,7 +2646,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "HCLTech",
@@ -2699,7 +2657,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.hcltech.com/careers\nCall log:\n  - navigating to \"https://www.hcltech.com/careers\", waiting until \"domcontentloaded\"\n",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Tech Mahindra",
@@ -2710,7 +2668,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Cognizant",
@@ -2721,7 +2679,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Accenture",
@@ -2732,7 +2690,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Capgemini",
@@ -2743,7 +2701,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "LTIMindtree",
@@ -2754,7 +2712,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Persistent Systems",
@@ -2765,7 +2723,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.persistent.com/careers/\nCall log:\n  - navigating to \"https://www.persistent.com/careers/\", waiting until \"domcontentloaded\"\n",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Mphasis",
@@ -2776,7 +2734,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Hexaware",
@@ -2787,7 +2745,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Zensar",
@@ -2798,7 +2756,7 @@
    "status": "ok",
    "count": 2,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Coforge",
@@ -2809,7 +2767,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.coforge.com/\nCall log:\n  - navigating to \"https://careers.coforge.com/\", waiting until \"domcontentloaded\"\n",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Birlasoft",
@@ -2820,7 +2778,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Razorpay",
@@ -2831,7 +2789,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "PhonePe",
@@ -2842,7 +2800,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "CRED",
@@ -2853,7 +2811,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Groww",
@@ -2864,7 +2822,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Zerodha",
@@ -2875,7 +2833,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Meesho",
@@ -2886,7 +2844,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Paytm",
@@ -2897,7 +2855,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Slice",
@@ -2908,7 +2866,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Jupiter",
@@ -2919,7 +2877,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Zepto",
@@ -2930,7 +2888,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Dream11",
@@ -2941,7 +2899,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Juspay",
@@ -2952,7 +2910,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Cars24",
@@ -2963,7 +2921,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Urban Company",
@@ -2974,7 +2932,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "PhysicsWallah",
@@ -2985,7 +2943,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Lenskart",
@@ -2996,7 +2954,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Nykaa",
@@ -3007,7 +2965,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nykaa.com/careers\nCall log:\n  - navigating to \"https://www.nykaa.com/careers\", waiting until \"domcontentloaded\"\n",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "BharatPe",
@@ -3018,7 +2976,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "Navi",
@@ -3029,7 +2987,7 @@
    "status": "failed",
    "count": 0,
    "error": " | browser: page showed no job list (needs a custom scraper) ",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   },
   {
    "name": "ShareChat",
@@ -3040,7 +2998,7 @@
    "status": "ok",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-24T18:06:06+00:00"
+   "checked_at": "2026-12-25T03:56:05+00:00"
   }
  ]
 }
